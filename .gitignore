@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Course media and generated data: the videos belong to CodeWithHarry,
+# and everything below can be regenerated with the scripts
+videos/
+audios/
+jsons/
+merged_jsons/
+*.joblib
+*.zip
+prompt.txt
+
+# Personal files
+PROJECT_NOTES.md
+RAG_Project_Complete_Guide.pdf
+
+# Secrets and editor settings
+.env
+.vscode/
+.idea/

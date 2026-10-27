@@ -1,0 +1,8 @@
+# Packages for the local scripts (video_to_mp3.py, merge_chunks.py, create_embeddings.py, process_incoming.py).
+# Whisper is installed inside Google Colab by transcribe_colab.ipynb, so it isn't listed here.
+# Also needed outside pip: ffmpeg, and Ollama with the bge-m3 and llama3.2 models.
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+joblib==1.6.0
+requests==2.34.2
